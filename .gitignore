@@ -1,0 +1,18 @@
+# Raw data: never commit it (the .gitkeep keeps the folder in the repo)
+data/*
+!data/.gitkeep
+
+# Exported model + live service state (rebuild with `python -m src.train_final`)
+artifacts/
+
+# Python / tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local environment
+.env
+.DS_Store
